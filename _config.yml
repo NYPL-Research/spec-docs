@@ -9,6 +9,8 @@ baseurl: /spec-docs
 aux_links:
   Home: https://nypl-research.github.io/spec-docs
 
+plugins:
+  - jekyll-remote-theme
 
 # Callouts
 callouts:
