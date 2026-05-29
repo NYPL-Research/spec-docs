@@ -46,9 +46,9 @@ To navigate back to the **SPEC landing page** from other SPEC interfaces click o
 
 
 ## SPEC Modules
-There are several different main record types, or modules, in SPEC. SPEC objects refer to collection materials and are associated with acquisitions and/or collections. These modules are documented in the [SPEC Acquisitions](https://nypl.github.io/pres-docs/spec/specAcquisitions.html), [SPEC Collections](https://nypl.github.io/pres-docs/spec/specCollections.html), and [SPEC Objects](https://nypl.github.io/pres-docs/spec/specObjects.html) sections of this site.
+There are several different main record types, or modules, in SPEC. SPEC objects refer to collection materials and are associated with acquisitions and/or collections. These modules are documented in the [SPEC Acquisitions](https://nypl-research.github.io/spec-docs/specAcquisitions.html), [SPEC Collections](https://nypl-research.github.io/spec-docs/specCollections.html), and [SPEC Objects](https://nypl-research.github.io/spec-docs/specObjects.html) sections of this site.
 
-As of June 2025, [SPEC Projects](https://nypl.github.io/pres-docs/spec/specProjects.html) is an unfinished module and remains in limited use.
+As of June 2025, [SPEC Projects](https://nypl-research.github.io/spec-docs/specProjects.html) is an unfinished module and remains in limited use.
 
 A controlled location hierarchy for NYPL storage locations is maintained in the Locations module (CLMGT only), and the Outgoing Loans module (Registrar only) records outgoing loan information. These modules are not yet documented on this site. 
 
