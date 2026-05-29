@@ -1,35 +1,59 @@
 ---
 title: Home
-layout: home
+layout: default
+nav_order: 0
 ---
 
-This is a *bare-minimum* template to create a Jekyll site that uses the [Just the Docs] theme. You can easily set the created site to be published on [GitHub Pages] – the [README] file explains how to do that, along with other details.
+# spec-docs
+{: .fs-9 }
 
-If [Jekyll] is installed on your computer, you can also build and preview the created site *locally*. This lets you test changes before committing them, and avoids waiting for GitHub Pages.[^1] And you will be able to deploy your local build to a different platform than GitHub Pages.
+Welcome to the documentation site for SPEC.
+{: .fs-6 .fw-300 }
 
-More specifically, the created site:
 
-- uses a gem-based approach, i.e. uses a `Gemfile` and loads the `just-the-docs` gem
-- uses the [GitHub Pages / Actions workflow] to build and publish the site on GitHub Pages
+# SPEC
+SPEC is a FileMaker based internal database application. It functions primarily as a collection management tool supporting efforts to preserve, maintain, and enhance access to NYPL’s special collections. 
 
-Other than that, you're free to customize sites that you create with this template, however you like. You can easily change the versions of `just-the-docs` and Jekyll it uses, as well as adding further plugins.
+SPEC allows Research Library staff to record information on the object level. Unlike other systems such as the Library Catalog and the Archives Portal, which focus on description for search and discovery, SPEC is tailored to record and surface detailed information about each object. These records complement data from other systems and provide a more granular level of tracking supporting various internal workflows.
 
-[Browse our documentation][Just the Docs] to learn more about how to use this theme.
+In addition to objects, SPEC stores information about acquisitions, collections, processing and preservation projects, outgoing loans, and storage locations. These records are interrelated and linked through the objects they describe, offering a comprehensive view of each object’s lifecycle and associations.
 
-To get started with creating a site, simply:
 
-1. click "[use this template]" to create a GitHub repository
-2. go to Settings > Pages > Build and deployment > Source, and select GitHub Actions
+## Accounts and Privileges 
+To request a [new account 🔒](https://nyplprod.service-now.com/nyplsp?id=sc_cat_item&sys_id=583fa04c1b9c305090088550cd4bcb3e){:target="_blank"} or a [password reset 🔒](https://nyplprod.service-now.com/nyplsp?id=sc_cat_item&sys_id=7a94d5bb1b88fc1090088550cd4bcb66){:target="_blank"} file a ServiceNow ticket.
 
-If you want to maintain your docs in the `docs` directory of an existing project repo, see [Hosting your docs from an existing project repo](https://github.com/just-the-docs/just-the-docs-template/blob/main/README.md#hosting-your-docs-from-an-existing-project-repo) in the template README.
+Staff privileges to view, edit, or create records in SPEC vary based on the requirements of their job and their division or department. Generally, division staff have access to records that are assigned to their division.
 
-----
 
-[^1]: [It can take up to 10 minutes for changes to your site to publish after you push the changes to GitHub](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/creating-a-github-pages-site-with-jekyll#creating-your-site).
+## Connecting
+SPEC can be accessed via the FileMaker client or browser. Most SPEC functionality is available via both client and browser. Connection options may depend on a user's SPEC account type. Working remotely or using wifi requires a working and properly configured connection to NYPL's VPN. Requests for [installation of FileMaker software 🔒](https://nyplprod.service-now.com/nyplsp?id=sc_cat_item&sys_id=194f82c0e91ac1006a42bcaec0898ac1){:target="_blank"} and for [VPN access 🔒](https://nyplprod.service-now.com/nyplsp?id=sc_cat_item&sys_id=3ae790c0878db9006a42c74d19434d00){:target="_blank"} can be made through ServiceNow. See also instructions on connecting to [OpenVPN 🔒](https://docs.google.com/document/d/1BQ-k__gyTYMnTP0RmDxcfY4-Tm6dkdMw5mQEivNUt-4/edit?usp=sharing){:target="_blank"}.
 
-[Just the Docs]: https://just-the-docs.github.io/just-the-docs/
-[GitHub Pages]: https://docs.github.com/en/pages
-[README]: https://github.com/just-the-docs/just-the-docs-template/blob/main/README.md
-[Jekyll]: https://jekyllrb.com
-[GitHub Pages / Actions workflow]: https://github.blog/changelog/2022-07-27-github-pages-custom-github-actions-workflows-beta/
-[use this template]: https://github.com/just-the-docs/just-the-docs-template/generate
+Follow these steps when connecting to SPEC using the FileMaker client for the first time, either on a new workstation or after a software update:  
+- Open FileMaker and select File > Hosts from the menu
+- Click on FileMaker PRODUCTION. *If FileMaker PRODUCTION is not listed, file a ServiceNow ticket (see link below) to request the IP address of the server. Once you have the IP address, click on the + button in the left panel of the Hosts pop-up window (next to the Hosts Search bar), enter the IP address in the Host Internet Address field and "FileMaker PRODUCTION" in the Favorite Host's Name field*
+- If an SSL certificate warning message appears, check “Always permit connection to this host” and then click on the Connect button
+- Log in to the server using the SPEC credentials provided via email
+- Right click on CollectionInfo and select "Add to Favorites." From now on CollectionInfo will appear under File > Favorites and in the Favorites window when opening FileMaker 
+- Click on CollectionInfo and log in with the SPEC credentials provided via email
+
+If connecting to SPEC using the browser, use the url provided in your account set-up email.
+
+
+## SPEC Landing Page
+The SPEC landing page opens when first logging into the database. From the landing page navigate to the different SPEC modules and access select SPEC functionality. The links visible on the landing page vary based on user account privileges. 
+
+To navigate back to the **SPEC landing page** from other SPEC interfaces click on the **SPEC logo** found in the upper left corner. If using the browser, do not use the browser's back button; all navigation must be done within the SPEC interfaces. 
+
+
+## SPEC Modules
+There are several different main record types, or modules, in SPEC. SPEC objects refer to collection materials and are associated with acquisitions and/or collections. These modules are documented in the [SPEC Acquisitions](https://nypl.github.io/pres-docs/spec/specAcquisitions.html), [SPEC Collections](https://nypl.github.io/pres-docs/spec/specCollections.html), and [SPEC Objects](https://nypl.github.io/pres-docs/spec/specObjects.html) sections of this site.
+
+As of June 2025, [SPEC Projects](https://nypl.github.io/pres-docs/spec/specProjects.html) is an unfinished module and remains in limited use.
+
+A controlled location hierarchy for NYPL storage locations is maintained in the Locations module (CLMGT only), and the Outgoing Loans module (Registrar only) records outgoing loan information. These modules are not yet documented on this site. 
+
+SPEC initially grew out of a legacy system, CMS, used by NYPL's Manuscripts and Archives (MSS) and Rare Book (RBK) divisions. Some legacy interfaces are still accessible to MSS and RBK division staff only. These functionalities are no longer supported and not documented on this site. 
+
+
+## Reporting Bugs and Other Requests
+File a [ServiceNow ticket 🔒](https://nyplprod.service-now.com/nyplsp?id=sc_cat_item&sys_id=5e3263d3e982c1006a42bcaec0898a27){:target="_blank"} to report a bug, connection issue, or request a custom data report.
