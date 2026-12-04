@@ -13,7 +13,7 @@ There are two types of objects in SPEC: items and containers.
 An item in SPEC is always a single thing that is not a container. It is an object that is part of the Research Libraries' collections, such as a book, a photograph, a VHS cassette, or a digital file. 
 
 {: .tip }
-> Items in SPEC are not intellectual or bibliographic entities. Item has a more literal meaning in SPEC. It is NOT synonymous with an "item record" in the catalog. In SPEC, a bound volume, such as a book or manuscript diary, is considered a single item. On the other hand, an unbound 40-page manuscript is not a single (manuscript) item, but 40 items.
+> Items in SPEC are not intellectual or bibliographic entities. Item has a more literal meaning in SPEC and is NOT always synonymous with an "item record" in the catalog. In SPEC, a bound volume, such as a book or manuscript diary, is considered a single item. On the other hand, an unbound 40-page manuscript is not a single (manuscript) item, but 40 items.
 
 Containers are objects containing items and/or other containers. Containers are not considered part of the Research Libraries' collections and are also distinct from storage locations since they are not fixed to a physical place. The contents of containers can be represented in SPEC in two ways: with related object records or content estimates.
 

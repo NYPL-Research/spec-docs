@@ -14,7 +14,7 @@ Objects are the physical or digital entities that fall into two object types: co
 SPEC objects are created and updated in the course of various activities, including acquisitions, accessioning, collections survey, processing, and through data imports. The goal is to populate SPEC with object records for every special collection item and container on the shelf in the Research Libraries. Object records within containers are created as needed, particularly for workflows that require a more granular level of tracking, such as special collections moves, loans, conservation efforts, and audio/visual digitization projects.
 
 {: .note }
-> This documentation describes SPEC object record elements and SPEC functionality for searching, creating, and editing SPEC objects. It does not specify best practices within specific workflows, which are outlined elsewhere on this site and within other internal documentation.
+> This documentation describes SPEC object record elements and SPEC functionality for searching, creating, and editing SPEC objects. It does not specify best practices within specific workflows.
 
 
 ## Object Search
