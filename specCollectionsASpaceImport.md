@@ -13,7 +13,9 @@ nav_order: 2
 {: .note }
 > This functionality does not synchronize records across ArchivesSpace and SPEC. It only helps streamline the creation of new object records in SPEC after archival processing of a collection is completed. Changes to any data points that appear in both systems must be manually updated by end users in both systems to ensure long term data integrity.
 
-When the entry of top containers for a resource record in ArchivesSpace is complete, navigate to **Collection Summary** interface for the corresponding collection record in SPEC and use the **Request ASpace Import** button in the SPEC Records section to initiate an import request.
+Before initiating the ASpace Import Request ensure that all top containers for a resource record have been entered, barcoded, and assigned a top container profile in ArchivesSpace. When the entry of top containers in ArchivesSpace is complete, navigate to **Collection Summary** interface for the corresponding collection record in SPEC and use the **Request ASpace Import** button in the SPEC Records section to initiate an import request.
+
+
 
 - Most requests will be processed within 24 hours
 - AMI containers will be EXCLUDED from the import, archivists should ensure all AMI containers and AMI container/item relationships are correct in SPEC
